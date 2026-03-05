@@ -1,0 +1,36 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "edit-function-prototype",
+    "version": "1.0.0",
+    "entryPoint": "edit_function_prototype.py",
+    "idaVersions": [
+      "9.0",
+      "9.1",
+      "9.2",
+      "9.3"
+    ],
+    "description": "Edit a function prototype and symbol name together from one dialog",
+    "license": "MIT",
+    "urls": {
+      "repository": "https://github.com/oxiKKK/ida-edit-function-prototype"
+    },
+    "logoPath": ".img/logo.png",
+    "categories": [
+      "api-scripting-and-automation",
+      "ui-ux-and-visualization"
+    ],
+    "authors": [
+      {
+        "name": "oxiKKK",
+        "email": "oxsscze@gmail.com"
+      }
+    ],
+    "keywords": [
+      "functions",
+      "types",
+      "rename",
+      "prototype"
+    ]
+  }
+}
