@@ -4,7 +4,7 @@
   <img src=".img/logo_16_9.png" />
 </p>
 
-This IDA plugin replaces the function-header `Set Item Type...` workflow with a single dialog that edits:
+This IDA plugin replaces the default `Set Item Type...` dialog with a new dialog that edits:
 
 - the full C prototype
 - the function symbol name
