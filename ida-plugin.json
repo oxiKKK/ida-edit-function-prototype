@@ -2,13 +2,15 @@
   "IDAMetadataDescriptorVersion": 1,
   "plugin": {
     "name": "edit-function-prototype",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "entryPoint": "edit_function_prototype.py",
     "idaVersions": [
       "9.0",
       "9.1",
       "9.2",
-      "9.3"
+      "9.3",
+      "9.4",
+      "9.5"
     ],
     "description": "Edit a function prototype and symbol name together from one dialog",
     "license": "MIT",
